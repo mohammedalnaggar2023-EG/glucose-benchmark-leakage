@@ -1,0 +1,13 @@
+threshold,net_benefit,treat_all,run
+0.05,0.034116541353383455,0.0043859649122807015,native15-real__chronos2_ctx7d__C0_cgm_only
+0.1,0.024074074074074074,-0.05092592592592593,native15-real__chronos2_ctx7d__C0_cgm_only
+0.15,0.012780112044817927,-0.1127450980392157,native15-real__chronos2_ctx7d__C0_cgm_only
+0.2,-0.006250000000000002,-0.18229166666666666,native15-real__chronos2_ctx7d__C0_cgm_only
+0.25,0.0,-0.26111111111111107,native15-real__chronos2_ctx7d__C0_cgm_only
+0.3,0.0,-0.35119047619047616,native15-real__chronos2_ctx7d__C0_cgm_only
+0.35,0.0,-0.45512820512820507,native15-real__chronos2_ctx7d__C0_cgm_only
+0.39999999999999997,0.0,-0.5763888888888887,native15-real__chronos2_ctx7d__C0_cgm_only
+0.44999999999999996,0.0,-0.7196969696969695,native15-real__chronos2_ctx7d__C0_cgm_only
+0.49999999999999994,0.0,-0.8916666666666665,native15-real__chronos2_ctx7d__C0_cgm_only
+0.5499999999999999,0.0,-1.1018518518518514,native15-real__chronos2_ctx7d__C0_cgm_only
+0.6,0.0,-1.3645833333333333,native15-real__chronos2_ctx7d__C0_cgm_only

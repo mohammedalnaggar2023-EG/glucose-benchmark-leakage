@@ -1,0 +1,13 @@
+chronos-forecasting>=2.3
+simglucose
+torch
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+lightgbm
+matplotlib
+tabulate
+pytest
+# optional: timesfm[torch,xreg]   (TimesFM 2.5 baseline)

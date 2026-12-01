@@ -1,0 +1,10 @@
+study,year,venue,doi,used_real_hupa,task,sampling_seen_by_models,acknowledges_15min_interpolation,targets_restricted_to_real,verdict
+Diaz-Velazco et al.,2026,Technologies,10.3390/technologies14070399,yes,30-min forecasting (TSFMs),5 min (6-step horizon),yes (notes 15-min acquisition interpolated to 5 min),not stated,affected
+Manchanda et al.,2025,Diabetology,10.3390/diabetology6100115,yes,60-min forecasting (LSTM),5 min (36-step input; 12-step output),no (states 5-min recording; no imputation needed),not stated,affected
+Tan & McBeth,2026,arXiv,10.48550/arxiv.2603.04955,yes,30/60-min forecasting (LSTM/GRU/Transformer + UQ),5 min (6/12 steps),no (states sampling rate five minutes; no interpolation needed),not stated,affected
+Lu et al. (GlucoFM-Bench),2026,arXiv,10.48550/arxiv.2606.06881,yes,15-90-min forecasting (TSFM benchmark),5 min (listed as native frequency; dense stride),no,not stated,affected
+Indriani et al.,2026,Artificial Intelligence in Health,10.36922/aih026270074,yes,postprandial glucose 30-120 min,5 min (states five-minute resolution),no,not stated,affected (meal-anchored targets)
+El Bouhissi et al.,2026,J Assoc Med Sci,10.12982/jams.2026.038,yes,glucose classification/prediction,5 min (states 5-minute timestamps),no,not stated,affected
+Aqil & Afzal,2025,Int J Comput Artif Intell,10.33545/27076571.2025.v6.i2e.397,yes,60-min forecasting,15 min grid,implicitly (avoids interpolated targets),yes,not affected
+Kolev et al.,2026,Applied Sciences,10.3390/app16083928,no (synthetic stand-in; download failed),forecasting benchmark,15 min,,,not applicable
+Cinar & Maleshkova (DiaData),2025,BIO Web Conf,10.1051/bioconf/202519503001,integrated into DiaData,dataset integration,resampled to 5 min,no,,propagates interpolated series

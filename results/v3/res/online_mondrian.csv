@@ -1,0 +1,53 @@
+cohort,model,method,regime,n,coverage,lo,hi,width
+HUPA-UCM main,chronos2,cqr,low,23,0.878,0.83,0.92,100.6
+HUPA-UCM main,chronos2,cqr,all,25,0.896,0.884,0.909,107.4
+HUPA-UCM main,chronos2,online_mondrian,low,23,0.888,0.846,0.928,105.2
+HUPA-UCM main,chronos2,online_mondrian,all,25,0.896,0.885,0.907,105.0
+HUPA-UCM main,timesfm25,cqr,low,17,0.907,0.873,0.941,100.1
+HUPA-UCM main,timesfm25,cqr,all,25,0.917,0.902,0.932,110.9
+HUPA-UCM main,timesfm25,online_mondrian,low,17,0.907,0.874,0.941,96.9
+HUPA-UCM main,timesfm25,online_mondrian,all,25,0.901,0.886,0.917,105.2
+HUPA-UCM main,lgbm,cqr,low,23,0.896,0.841,0.943,115.1
+HUPA-UCM main,lgbm,cqr,all,25,0.899,0.882,0.915,115.4
+HUPA-UCM main,lgbm,online_mondrian,low,23,0.897,0.847,0.942,103.1
+HUPA-UCM main,lgbm,online_mondrian,all,25,0.899,0.883,0.916,112.1
+HUPA-UCM main,chronos2_ftlpo500,cqr,low,23,0.894,0.85,0.935,110.1
+HUPA-UCM main,chronos2_ftlpo500,cqr,all,25,0.893,0.88,0.907,107.8
+HUPA-UCM main,chronos2_ftlpo500,online_mondrian,low,23,0.885,0.837,0.927,106.8
+HUPA-UCM main,chronos2_ftlpo500,online_mondrian,all,25,0.89,0.881,0.899,105.7
+HUPA-UCM 10-day window,chronos2,cqr,low,24,0.856,0.818,0.892,107.7
+HUPA-UCM 10-day window,chronos2,cqr,all,25,0.906,0.891,0.92,117.4
+HUPA-UCM 10-day window,chronos2,online_mondrian,low,24,0.855,0.818,0.889,101.9
+HUPA-UCM 10-day window,chronos2,online_mondrian,all,25,0.9,0.894,0.907,109.2
+HUPA-UCM 10-day window,timesfm25,cqr,low,24,0.884,0.846,0.92,116.3
+HUPA-UCM 10-day window,timesfm25,cqr,all,25,0.914,0.903,0.926,118.0
+HUPA-UCM 10-day window,timesfm25,online_mondrian,low,24,0.858,0.814,0.894,100.5
+HUPA-UCM 10-day window,timesfm25,online_mondrian,all,25,0.907,0.898,0.915,110.6
+HUPA-UCM 10-day window,lgbm,cqr,low,24,0.896,0.848,0.935,123.1
+HUPA-UCM 10-day window,lgbm,cqr,all,25,0.917,0.903,0.931,126.5
+HUPA-UCM 10-day window,lgbm,online_mondrian,low,24,0.869,0.821,0.911,100.2
+HUPA-UCM 10-day window,lgbm,online_mondrian,all,25,0.911,0.898,0.925,117.8
+MetaboNet main,chronos2,cqr,low,41,0.85,0.814,0.883,111.4
+MetaboNet main,chronos2,cqr,all,62,0.915,0.902,0.927,130.2
+MetaboNet main,chronos2,online_mondrian,low,41,0.895,0.865,0.925,129.0
+MetaboNet main,chronos2,online_mondrian,all,62,0.914,0.905,0.923,124.5
+MetaboNet main,timesfm25,cqr,low,41,0.876,0.839,0.91,117.4
+MetaboNet main,timesfm25,cqr,all,62,0.921,0.91,0.932,129.9
+MetaboNet main,timesfm25,online_mondrian,low,41,0.887,0.849,0.92,123.1
+MetaboNet main,timesfm25,online_mondrian,all,62,0.919,0.91,0.928,123.2
+MetaboNet main,lgbm,cqr,low,41,0.913,0.88,0.942,120.8
+MetaboNet main,lgbm,cqr,all,62,0.922,0.91,0.934,128.5
+MetaboNet main,lgbm,online_mondrian,low,41,0.902,0.859,0.935,117.8
+MetaboNet main,lgbm,online_mondrian,all,62,0.914,0.901,0.926,121.5
+MetaboNet main,chronos2_ftlpo500,cqr,low,41,0.914,0.883,0.943,121.2
+MetaboNet main,chronos2_ftlpo500,cqr,all,62,0.921,0.912,0.93,126.5
+MetaboNet main,chronos2_ftlpo500,online_mondrian,low,41,0.895,0.86,0.928,111.6
+MetaboNet main,chronos2_ftlpo500,online_mondrian,all,62,0.917,0.909,0.924,121.2
+MetaboNet extension,chronos2,cqr,low,89,0.894,0.87,0.918,112.2
+MetaboNet extension,chronos2,cqr,all,219,0.922,0.913,0.931,136.4
+MetaboNet extension,chronos2,online_mondrian,low,89,0.918,0.9,0.936,108.7
+MetaboNet extension,chronos2,online_mondrian,all,219,0.902,0.896,0.909,117.1
+MetaboNet extension,lgbm,cqr,low,89,0.927,0.906,0.949,117.3
+MetaboNet extension,lgbm,cqr,all,219,0.916,0.907,0.925,128.4
+MetaboNet extension,lgbm,online_mondrian,low,89,0.907,0.884,0.929,101.9
+MetaboNet extension,lgbm,online_mondrian,all,219,0.901,0.893,0.909,114.5

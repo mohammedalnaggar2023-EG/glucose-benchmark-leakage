@@ -1,0 +1,13 @@
+threshold,net_benefit,treat_all,run
+0.05,0.03365413533834587,0.0033082706766917255,native15-real__lgbm_local__C0_cgm_only
+0.1,0.021333333333333333,-0.05206349206349206,native15-real__lgbm_local__C0_cgm_only
+0.15,0.006789915966386555,-0.11394957983193275,native15-real__lgbm_local__C0_cgm_only
+0.2,-0.0022857142857142868,-0.18357142857142855,native15-real__lgbm_local__C0_cgm_only
+0.25,0.0,-0.2624761904761905,native15-real__lgbm_local__C0_cgm_only
+0.3,0.0,-0.3526530612244898,native15-real__lgbm_local__C0_cgm_only
+0.35,0.0,-0.4567032967032967,native15-real__lgbm_local__C0_cgm_only
+0.39999999999999997,0.0,-0.5780952380952379,native15-real__lgbm_local__C0_cgm_only
+0.44999999999999996,0.0,-0.7215584415584414,native15-real__lgbm_local__C0_cgm_only
+0.49999999999999994,0.0,-0.8937142857142856,native15-real__lgbm_local__C0_cgm_only
+0.5499999999999999,0.0,-1.1041269841269838,native15-real__lgbm_local__C0_cgm_only
+0.6,0.0,-1.367142857142857,native15-real__lgbm_local__C0_cgm_only

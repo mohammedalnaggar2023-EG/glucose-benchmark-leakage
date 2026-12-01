@@ -1,0 +1,10 @@
+test,horizon_min,run,mean_rank,friedman_p,nemenyi_cd,n_patients
+friedman_nemenyi,30,native15-real__lgbm__C0_cgm_only,2.12,0.5945205479701883,0.6627004753280323,25
+friedman_nemenyi,30,native15-real__lgbm__C4_announced,1.84,0.5945205479701883,0.6627004753280323,25
+friedman_nemenyi,30,native15-real__lgbm_simaug__C4_announced,2.04,0.5945205479701883,0.6627004753280323,25
+friedman_nemenyi,60,native15-real__lgbm__C0_cgm_only,2.12,0.22763768838381504,0.6627004753280323,25
+friedman_nemenyi,60,native15-real__lgbm__C4_announced,1.72,0.22763768838381504,0.6627004753280323,25
+friedman_nemenyi,60,native15-real__lgbm_simaug__C4_announced,2.16,0.22763768838381504,0.6627004753280323,25
+friedman_nemenyi,120,native15-real__lgbm__C0_cgm_only,2.0,0.8521437889662142,0.6627004753280323,25
+friedman_nemenyi,120,native15-real__lgbm__C4_announced,1.92,0.8521437889662142,0.6627004753280323,25
+friedman_nemenyi,120,native15-real__lgbm_simaug__C4_announced,2.08,0.8521437889662142,0.6627004753280323,25
